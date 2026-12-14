@@ -1,8 +1,10 @@
-# Grace Chen
-
 ### Environmental Economics Portfolio
 
-<p align="center">   <img src="[https://img.shields.io/badge/ECON_238-183B56?style=for-the-badge](https://img.shields.io/badge/ECON_238-183B56?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/University_of_Rochester-287C83?style=for-the-badge](https://img.shields.io/badge/University_of_Rochester-287C83?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/Fall-2026-4C9FAD?style=for-the-badge](https://img.shields.io/badge/Fall-2026-4C9FAD?style=for-the-badge)" /> </p>
+# 🌎 Grace Chen
+
+![ECON 238](https://img.shields.io/badge/ECON_238-183B56?style=flat-square)
+![University of Rochester](https://img.shields.io/badge/University_of_Rochester-287C83?style=flat-square)
+![Fall 2026](https://img.shields.io/badge/Fall_2026-4C9FAD?style=flat-square)
 
 ---
 
