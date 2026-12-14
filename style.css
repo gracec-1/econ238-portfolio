@@ -1,32 +1,147 @@
 
+/* =================================
+   GRACE CHEN - ECON 238 PORTFOLIO
+   ================================= */
+
+/* Global styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #E8F1F5;
-    color: #183B56;
-    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #EAF0F5;
+    color: #263746;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
 }
 
-h1, h2, h3 {
-    color: #183B56;
+/* Header / Hero */
+header {
+    background: linear-gradient(135deg, #142E46, #183B56, #287C83);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
 }
 
+header h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin: 0 0 12px;
+}
+
+header p {
+    color: #D3E5EC;
+    font-size: 16px;
+    margin: 6px 0;
+}
+
+/* Main content */
+main {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+/* Content sections */
+section {
+    background: #FFFFFF;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(24, 59, 86, 0.06);
+}
+
+section h2 {
+    color: #183B56;
+    font-size: 25px;
+    margin-top: 0;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #D9E8ED;
+}
+
+section p {
+    color: #566777;
+    font-size: 16px;
+}
+
+/* Assignment grid */
+section ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+section li {
+    margin: 0;
+    min-width: 0;
+    background: #F5F8FA;
+    border: 1px solid #E0E9EF;
+    border-radius: 10px;
+    padding: 17px 20px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease,
+                border-color 0.2s ease;
+}
+
+section li:hover {
+    transform: translateY(-4px);
+    border-color: #64A7AD;
+    box-shadow: 0 7px 18px rgba(24, 59, 86, 0.10);
+    background: #FFFFFF;
+}
+
+/* Links */
 a {
     color: #287C83;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
 }
 
 a:hover {
-    color: #4C9FAD;
+    color: #183B56;
 }
 
-table {
-    background-color: #FFFFFF;
-    border-radius: 8px;
+/* Footer */
+footer {
+    background: #142E46;
+    color: #D3E5EC;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+    margin-top: 60px;
 }
 
-th {
-    background-color: #183B56;
-    color: white;
-}
+/* Mobile responsiveness */
+@media (max-width: 650px) {
+    header {
+        padding: 60px 20px;
+    }
 
-td {
-    background-color: #FFFFFF;
+    main {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    section ul {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
 }
