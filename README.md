@@ -2,7 +2,7 @@
 
 ### Environmental Economics Portfolio
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/ECON_238-183B56?style=for-the-badge](https://img.shields.io/badge/ECON_238-183B56?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/University_of_Rochester-287C83?style=for-the-badge](https://img.shields.io/badge/University_of_Rochester-287C83?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Fall-2026-4C9FAD?style=for-the-badge](https://img.shields.io/badge/Fall-2026-4C9FAD?style=for-the-badge)" /> \</p>
+<p align="center">   <img src="[https://img.shields.io/badge/ECON_238-183B56?style=for-the-badge](https://img.shields.io/badge/ECON_238-183B56?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/University_of_Rochester-287C83?style=for-the-badge](https://img.shields.io/badge/University_of_Rochester-287C83?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/Fall-2026-4C9FAD?style=for-the-badge](https://img.shields.io/badge/Fall-2026-4C9FAD?style=for-the-badge)" /> </p>
 
 ---
 
@@ -37,4 +37,4 @@ This portfolio brings together my coursework exploring the economic, environment
 
 ---
 
-\<p align="center">   \<sub>GRACE CHEN · ECON 238 · UNIVERSITY OF ROCHESTER · 2026\</sub> \</p>
+<p align="center">   <sub>GRACE CHEN · ECON 238 · UNIVERSITY OF ROCHESTER · 2026</sub> </p>
