@@ -1,6 +1,6 @@
 ### Environmental Economics Portfolio
 
-# 🌎 Grace Chen
+# Grace Chen
 
 ![ECON 238](https://img.shields.io/badge/ECON_238-183B56?style=flat-square)
 ![University of Rochester](https://img.shields.io/badge/University_of_Rochester-287C83?style=flat-square)
